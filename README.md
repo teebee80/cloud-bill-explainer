@@ -23,4 +23,4 @@ A CSV with the columns `month` (like 2026-11), `service` and `cost`, covering at
 
 Tested only on sample data. It shows what changed, not why. The cost table is sent to Anthropic's API, so don't upload confidential data without permission.
 
-
+![App screenshot](screenshot.png)
